@@ -27,7 +27,7 @@ Warning: Permanently added '[bandit.labs.overthewire.org]:2220' (ED25519) to the
                       This is an OverTheWire game server. 
             More information on http://www.overthewire.org/wargames
 
-bandit0@bandit.labs.overthewire.org's password: 
+bandit0@bandit.labs.overthewire.org's password: bandit0
 
 ```
 
@@ -47,7 +47,7 @@ drwxr-xr-x 49 root    root    4.0K Sep  1 06:30 ..
 - Next. 
 ```
 bandit0@bandit:~$ cat readme
-flag-bandit0to1: *****
+NH2SXQwcBdpmTEzi3bvBHMM9H66vVXjL
 ```
 
 - Next. 
@@ -86,7 +86,7 @@ drwxr-xr-x 49 root    root    4.0K Sep  1 06:30 ..
 -rw-r--r--  1 root    root    3.7K Jan  6  2022 .bashrc
 -rw-r--r--  1 root    root     807 Jan  6  2022 .profile
 bandit1@bandit:~$ cat ./-
-flag-bandit1to2: *****
+rRGizSaX8Mk1RTb1CNQoXTcYZWU6lgzi
 ```
 
 - Next.
@@ -141,7 +141,7 @@ cat: ./-: No such file or directory
 - Next. (Right Way)
 ```
 bandit2@bandit:~$ cat "spaces in this filename"
-flag-bandit2to3: *****
+aBZ0W5EmUfAf7kHTQeOwd8bauFJ2lAiG
 ```
 
 - Next. 
@@ -223,7 +223,117 @@ Failed to add the host to the list of known hosts (/home/bandit3/.ssh/known_host
                       This is an OverTheWire game server. 
             More information on http://www.overthewire.org/wargames
 
-bandit4@bandit.labs.overthewire.org's password: 
+bandit4@bandit.labs.overthewire.org's password: (password-flag-bandit3to4) 
+```
+
+- Next. 
+```
+bandit4@bandit:~$ ls -lah
+total 24K
+drwxr-xr-x  3 root root 4.0K Sep  1 06:30 .
+drwxr-xr-x 49 root root 4.0K Sep  1 06:30 ..
+-rw-r--r--  1 root root  220 Jan  6  2022 .bash_logout
+-rw-r--r--  1 root root 3.7K Jan  6  2022 .bashrc
+drwxr-xr-x  2 root root 4.0K Sep  1 06:30 inhere
+-rw-r--r--  1 root root  807 Jan  6  2022 .profile
+```
+
+- Next. 
+```
+bandit4@bandit:~$ cd inhere/
+bandit4@bandit:~/inhere$ ls -lah
+total 48K
+drwxr-xr-x 2 root    root    4.0K Sep  1 06:30 .
+drwxr-xr-x 3 root    root    4.0K Sep  1 06:30 ..
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file00
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file01
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file02
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file03
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file04
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file05
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file06
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file07
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file08
+-rw-r----- 1 bandit5 bandit4   33 Sep  1 06:30 -file09
+```
+
+- Next.
+```
+bandit4@bandit:~/inhere$ cat < -file07
+lrIWWI6bB37kxfiCQZqUdOIYfr6eEeqR
+```
+
+- Next. 
+```
+bandit4@bandit:~/inhere$ ssh bandit5@bandit.labs.overthewire.org -p 2220
+The authenticity of host '[bandit.labs.overthewire.org]:2220 ([127.0.0.1]:2220)' can't be established.
+ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
+This key is not known by any other names
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Could not create directory '/home/bandit4/.ssh' (Permission denied).
+Failed to add the host to the list of known hosts (/home/bandit4/.ssh/known_hosts).
+                         _                     _ _ _   
+                        | |__   __ _ _ __   __| (_) |_ 
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_ 
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+                                                       
+
+                      This is an OverTheWire game server. 
+            More information on http://www.overthewire.org/wargames
+
+bandit5@bandit.labs.overthewire.org's password: (password-flag-bandit4to5) 
+```
+
+- Next. 
+```
+bandit5@bandit:~$ ls -lah
+total 24K
+drwxr-xr-x  3 root root    4.0K Sep  1 06:30 .
+drwxr-xr-x 49 root root    4.0K Sep  1 06:30 ..
+-rw-r--r--  1 root root     220 Jan  6  2022 .bash_logout
+-rw-r--r--  1 root root    3.7K Jan  6  2022 .bashrc
+drwxr-x--- 22 root bandit5 4.0K Sep  1 06:30 inhere
+-rw-r--r--  1 root root     807 Jan  6  2022 .profile
+```
+
+- Next. 
+```
+bandit5@bandit:~$ cd inhere/
+bandit5@bandit:~/inhere$ ls -ll
+total 80
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere00
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere01
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere02
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere03
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere04
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere05
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere06
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere07
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere08
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere09
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere10
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere11
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere12
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere13
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere14
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere15
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere16
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere17
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere18
+drwxr-x--- 2 root bandit5 4096 Sep  1 06:30 maybehere19
+```
+
+- Next. 
+```
+bandit5@bandit:~/inhere$ find . -readable -size 1033c ! -executable
+./maybehere07/.file2
+```
+
+- Next. 
+```
+bandit5@bandit:~/inhere$ cat maybehere07/.file2
+P4L4vucdmLnm8I7Vl7jG1ApGSfjYKqJU
 ```
 
 - Next. 
@@ -231,111 +341,57 @@ bandit4@bandit.labs.overthewire.org's password:
 
 ```
 
+- Next. 
+```
+
+```
 
 - Next. 
 ```
 
 ```
 
+- Next. 
+```
+
+```
 
 - Next. 
 ```
 
 ```
 
+- Next. 
+```
+
+```
 
 - Next. 
 ```
 
 ```
 
+- Next. 
+```
+
+```
 
 - Next. 
 ```
 
 ```
 
+- Next. 
+```
+
+```
 
 - Next. 
 ```
 
 ```
 
-
 - Next. 
 ```
 
 ```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
-
-- Next. 
-```
-
-```
-
