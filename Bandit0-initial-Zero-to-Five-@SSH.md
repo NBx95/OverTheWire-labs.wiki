@@ -82,7 +82,6 @@ rRGizSaX8Mk1RTb1CNQoXTcYZWU6lgzi
 - Next.
 ```
 bandit1@bandit:~$ ssh bandit2@bandit.labs.overthewire.org -p 2220
-
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -132,7 +131,6 @@ aBZ0W5EmUfAf7kHTQeOwd8bauFJ2lAiG
 - Next. 
 ```
 bandit2@bandit:~$ ssh bandit3@bandit.labs.overthewire.org -p 2220
-
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -187,7 +185,6 @@ bandit3@bandit:~/inhere$ (inside the nano press ctrl+x, next NO: ready is done)
 - Next. 
 ```
 bandit3@bandit:~/inhere$ ssh bandit4@bandit.labs.overthewire.org -p 2220
-
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -241,7 +238,6 @@ lrIWWI6bB37kxfiCQZqUdOIYfr6eEeqR
 - Next. 
 ```
 bandit4@bandit:~/inhere$ ssh bandit5@bandit.labs.overthewire.org -p 2220
-
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -306,7 +302,6 @@ bandit5@bandit:~/inhere$ cat maybehere07/.file2
 P4L4vucdmLnm8I7Vl7jG1ApGSfjYKqJU
 ```
 
-#### banditFiveToSix ->
 ### In the next commit Zz-zZ
 
 [Bandit, five to ten, here n-n](https://github.com/NBx95/OverTheWire-labs/blob/main/Bandit-ssh-beginner/bandit0-ssh%40five-to-ten)
