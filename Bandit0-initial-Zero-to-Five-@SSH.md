@@ -12,11 +12,7 @@ OverTheWire Description:
 - Initializing with primary commands in the lab. 
 ```
 your@user: ssh bandit0@bandit.labs.overthewire.org -p 2220  
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([13.50.18.243]:2220)' can't be established.
-ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
-This key is not known by any other names
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Warning: Permanently added '[bandit.labs.overthewire.org]:2220' (ED25519) to the list of known hosts.
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -53,13 +49,7 @@ NH2SXQwcBdpmTEzi3bvBHMM9H66vVXjL
 - Next. 
 ```
 bandit0@bandit:~$ ssh bandit1@bandit.labs.overthewire.org -p 2220
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([127.0.0.1]:2220)' can't be established.
-ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
-This key is not known by any other names
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
--
-Could not create directory '/home/bandit0/.ssh' (Permission denied).
-Failed to add the host to the list of known hosts (/home/bandit0/.ssh/known_hosts).
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -92,12 +82,7 @@ rRGizSaX8Mk1RTb1CNQoXTcYZWU6lgzi
 - Next.
 ```
 bandit1@bandit:~$ ssh bandit2@bandit.labs.overthewire.org -p 2220
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([127.0.0.1]:2220)' can't be established.
-ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
-This key is not known by any other names
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Could not create directory '/home/bandit1/.ssh' (Permission denied).
-Failed to add the host to the list of known hosts (/home/bandit1/.ssh/known_hosts).
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -147,12 +132,7 @@ aBZ0W5EmUfAf7kHTQeOwd8bauFJ2lAiG
 - Next. 
 ```
 bandit2@bandit:~$ ssh bandit3@bandit.labs.overthewire.org -p 2220
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([127.0.0.1]:2220)' can't be established.
-ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
-This key is not known by any other names
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Could not create directory '/home/bandit2/.ssh' (Permission denied).
-Failed to add the host to the list of known hosts (/home/bandit2/.ssh/known_hosts).
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -207,12 +187,7 @@ bandit3@bandit:~/inhere$ (inside the nano press ctrl+x, next NO: ready is done)
 - Next. 
 ```
 bandit3@bandit:~/inhere$ ssh bandit4@bandit.labs.overthewire.org -p 2220
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([127.0.0.1]:2220)' can't be established.
-ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
-This key is not known by any other names
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Could not create directory '/home/bandit3/.ssh' (Permission denied).
-Failed to add the host to the list of known hosts (/home/bandit3/.ssh/known_hosts).
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -266,12 +241,7 @@ lrIWWI6bB37kxfiCQZqUdOIYfr6eEeqR
 - Next. 
 ```
 bandit4@bandit:~/inhere$ ssh bandit5@bandit.labs.overthewire.org -p 2220
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([127.0.0.1]:2220)' can't be established.
-ED25519 key fingerprint is SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY.
-This key is not known by any other names
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Could not create directory '/home/bandit4/.ssh' (Permission denied).
-Failed to add the host to the list of known hosts (/home/bandit4/.ssh/known_hosts).
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -336,6 +306,7 @@ bandit5@bandit:~/inhere$ cat maybehere07/.file2
 P4L4vucdmLnm8I7Vl7jG1ApGSfjYKqJU
 ```
 
+#### banditFiveToSix ->
 ### In the next commit Zz-zZ
 
 [Bandit, five to ten, here n-n](https://github.com/NBx95/OverTheWire-labs/blob/main/Bandit-ssh-beginner/bandit0-ssh%40five-to-ten)
