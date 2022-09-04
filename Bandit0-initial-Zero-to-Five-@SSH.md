@@ -337,3 +337,5 @@ P4L4vucdmLnm8I7Vl7jG1ApGSfjYKqJU
 ```
 
 ### In the next commit Zz-zZ
+
+[Bandit, five to ten, here n-n](https://github.com/NBx95/OverTheWire-labs/blob/main/Bandit-ssh-beginner/bandit0-ssh%40five-to-ten)
